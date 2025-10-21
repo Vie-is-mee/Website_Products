@@ -1,0 +1,95 @@
+.category_list {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.category_items {
+    padding: 20px;
+    background: orange;
+    width: 15%;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.sap_xep {
+    display: block;
+}
+
+
+
+.products_list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.products_item {
+    width: 28%;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.products_discount {
+    background: orange;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px;
+    width: 40px;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    bottom: 310px;
+    left: 290px;
+}
+
+.products_image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.products_title {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.products_meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.products_price {
+    font-size: 18px;
+    color: red;
+}
+
+
+.pagination {
+    display: flex;
+    align-items: center;
+}
+
+.pagination_number {
+    font-size: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.pagination_button {
+    padding: 5px;
+    background: orange;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+}
+

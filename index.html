@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+	<h2>Danh muc san pham</h2>
+	<div id="category" class="category_list"></div>
+
+	<h2>Danh sach san pham</h2>
+	<div id="search">
+		<input type="text" class="input_search" placeholder="Nhap tu khoa tim kiem">
+		<button class="button_search">Tim kiem</button>
+	</div>
+
+	<div id="filter">
+		<select class="sap_xep">
+			<option value="Mac dinh">Mac dinh</option>
+			<option value="Gia thap den cao">Gia thap den cao</option>
+			<option value="Gia cao den thap">Gia cao den thap</option>
+			<option value="Giam gia nhieu">Giam gia nhieu</option>
+		</select>
+	</div>
+
+	<div id="products" class="products_list"></div>
+
+	<div class="pagination">
+		<div class="pagination_button" id="paginationPrev">Prev</div>
+		<div class="pagination_number" id="paginationNum">1</div>
+		<div class="pagination_button" id="paginationNext">Next</div>
+	</div>
+
+	<script type="module" src="js/category.js"></script>
+	<script type="module" src="js/products.js"></script>
+</body>
+</html>
